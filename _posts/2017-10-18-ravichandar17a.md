@@ -23,6 +23,7 @@ lastpage: 378
 page: 369-378
 order: 369
 cycles: false
+bibtex_author: Ravichandar, Harish and Salehi, Iman and Dani, Ashwin
 author:
 - given: Harish
   family: Ravichandar

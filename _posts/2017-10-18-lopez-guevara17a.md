@@ -28,6 +28,7 @@ lastpage: 86
 page: 77-86
 order: 77
 cycles: false
+bibtex_author: Lopez-Guevara, Tatiana and Taylor, Nicholas K and Gutmann, Michael U and Ramamoorthy, Subramanian and Subr, Kartic
 author:
 - given: Tatiana
   family: Lopez-Guevara

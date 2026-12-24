@@ -22,6 +22,7 @@ lastpage: 16
 page: 1-16
 order: 1
 cycles: false
+bibtex_author: Dosovitskiy, Alexey and Ros, German and Codevilla, Felipe and Lopez, Antonio and Koltun, Vladlen
 author:
 - given: Alexey
   family: Dosovitskiy
